@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagaraj P | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .skill-pill {
+            transition: all 0.3s ease;
+        }
+        .skill-pill:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .project-card {
+            transition: all 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold gradient-text">Nagaraj P</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-gray-600 hover:text-blue-600 transition">About</a>
+                    <a href="#education" class="text-gray-600 hover:text-blue-600 transition">Education</a>
+                    <a href="#projects" class="text-gray-600 hover:text-blue-600 transition">Projects</a>
+                    <a href="#skills" class="text-gray-600 hover:text-blue-600 transition">Skills</a>
+                    <a href="#contact" class="text-gray-600 hover:text-blue-600 transition">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-600">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-2 px-4 shadow-lg">
+            <a href="#about" class="block py-2 text-gray-600 hover:text-blue-600 transition">About</a>
+            <a href="#education" class="block py-2 text-gray-600 hover:text-blue-600 transition">Education</a>
+            <a href="#projects" class="block py-2 text-gray-600 hover:text-blue-600 transition">Projects</a>
+            <a href="#skills" class="block py-2 text-gray-600 hover:text-blue-600 transition">Skills</a>
+            <a href="#contact" class="block py-2 text-gray-600 hover:text-blue-600 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-16 md:pt-32 md:pb-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-8 md:mb-0" data-aos="fade-right">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Hi, I'm <span class="gradient-text">Nagaraj P</span></h1>
+                <h2 class="text-2xl md:text-3xl font-semibold text-gray-600 mb-6">Computer Science Engineer</h2>
+                <p class="text-gray-600 mb-8 max-w-lg">Passionate about Data Structures, Algorithms, and Machine Learning. Building intelligent solutions to complex problems.</p>
+                <div class="flex space-x-4">
+                    <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition">Contact Me</a>
+                    <a href="https://github.com/nagarajp2004" target="_blank" class="border border-gray-300 hover:border-blue-600 text-gray-700 hover:text-blue-600 px-6 py-3 rounded-lg font-medium transition flex items-center">
+                        <i data-feather="github" class="mr-2"></i> GitHub
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center" data-aos="fade-left">
+                <div class="relative">
+                    <div class="w-64 h-64 md:w-80 md:h-80 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full overflow-hidden shadow-xl">
+                        <img src="image.png" alt="Profile" class="w-full h-full object-cover">
+                    </div>
+                   
+                           
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto bg-white rounded-xl shadow-sm">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold mb-4">About Me</h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto"></div>
+        </div>
+        <div class="flex flex-col md:flex-row">
+            <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8" data-aos="fade-right">
+                <h3 class="text-xl font-semibold mb-4">Personal Information</h3>
+                <ul class="space-y-3">
+                    <li class="flex items-start">
+                        <i data-feather="mail" class="text-blue-600 mr-3 mt-1"></i>
+                        <span>1rn22cs095.nagarajp@rnsit.ac.in</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="phone" class="text-blue-600 mr-3 mt-1"></i>
+                        <span>+91-7090925960</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="map-pin" class="text-blue-600 mr-3 mt-1"></i>
+                        <span>Bengaluru, Karnataka, India - 560098</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="linkedin" class="text-blue-600 mr-3 mt-1"></i>
+                        <a href="https://www.linkedin.com/in/nagaraj-p-2b9496256/" target="_blank" class="hover:underline">LinkedIn Profile</a>
+                    </li>
+                </ul>
+                <h3 class="text-xl font-semibold mt-8 mb-4">Hobbies & Interests</h3>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-gray-100 px-4 py-2 rounded-full text-sm font-medium">Stock Market Analysis</span>
+                    <span class="bg-gray-100 px-4 py-2 rounded-full text-sm font-medium">Chess</span>
+                    <span class="bg-gray-100 px-4 py-2 rounded-full text-sm font-medium">DSA</span>
+                </div>
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <h3 class="text-xl font-semibold mb-4">Professional Summary</h3>
+                <p class="text-gray-600 mb-6">
+                    I am a passionate Computer Science student with a keen interest in Data Structures and Algorithms (DSA) and Machine Learning. 
+                    I aim to apply my expertise in solving complex problems and contribute to the development of intelligent solutions. 
+                    I seek a role that provides opportunities for growth and innovation, aligning my skills with the organization's technological advancements.
+                </p>
+                <h3 class="text-xl font-semibold mb-4">Key Expertise</h3>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="flex items-center">
+                        <i data-feather="check-circle" class="text-green-500 mr-2"></i>
+                        <span>DBMS</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-feather="check-circle" class="text-green-500 mr-2"></i>
+                        <span>Machine Learning</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-feather="check-circle" class="text-green-500 mr-2"></i>
+                        <span>Microsoft Azure</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-feather="check-circle" class="text-green-500 mr-2"></i>
+                        <span>C++</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-feather="check-circle" class="text-green-500 mr-2"></i>
+                        <span>Operating Systems</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-feather="check-circle" class="text-green-500 mr-2"></i>
+                        <span>OOPs</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-feather="check-circle" class="text-green-500 mr-2"></i>
+                        <span>Data Structures</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold mb-4">Education</h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto"></div>
+        </div>
+        <div class="space-y-8">
+            <!-- Education Item 1 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm" data-aos="fade-up">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                    <div>
+                        <h3 class="text-xl font-semibold">RNS Institute of Technology</h3>
+                        <p class="text-gray-600">B.E. - Computer Science & Engineering</p>
+                    </div>
+                    <div class="mt-2 md:mt-0">
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">2022 - 2026</span>
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <p class="font-medium">CGPA: 9.05 / 10</p>
+                </div>
+            </div>
+            
+            <!-- Education Item 2 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                    <div>
+                        <h3 class="text-xl font-semibold">MKCPM PU COLLEGE, Chikmagalur</h3>
+                        <p class="text-gray-600">12th | PUE Karnataka</p>
+                    </div>
+                    <div class="mt-2 md:mt-0">
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">2022</span>
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <p class="font-medium">Percentage: 95.10 / 100</p>
+                </div>
+            </div>
+            
+            <!-- Education Item 3 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                    <div>
+                        <h3 class="text-xl font-semibold">DCMC CBSE SCHOOL, Chikmagalur</h3>
+                        <p class="text-gray-600">10th | CBSE</p>
+                    </div>
+                    <div class="mt-2 md:mt-0">
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">2020</span>
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <p class="font-medium">Percentage: 86.40 / 100</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto bg-white rounded-xl shadow-sm">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold mb-4">Projects</h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto"></div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Project 1 -->
+            <div class="project-card bg-gray-50 p-6 rounded-xl border border-gray-200 hover:border-blue-200 transition" data-aos="fade-up">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-xl font-semibold">AutoHire0.0</h3>
+                    <a href="https://github.com/nagarajp2004/AutoHire0.0" target="_blank" class="text-blue-600 hover:text-blue-800">
+                        <i data-feather="github"></i>
+                    </a>
+                </div>
+                <p class="text-gray-600 mb-4">AI-based recruitment platform using a multi-agent system to automate resume screening, candidate matching, and interview scheduling.</p>
+                <div class="mb-4">
+                    <p class="text-sm text-gray-500"><span class="font-medium">Mentor:</span> DR Sampada K S | <span class="font-medium">Team Size:</span> 4</p>
+                </div>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">Python</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">Pandas</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">NumPy</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">SQLite</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">LLM</span>
+                </div>
+                <ul class="space-y-2 text-sm text-gray-600">
+                    <li class="flex items-start">
+                        <i data-feather="check" class="text-green-500 mr-2 mt-0.5 flex-shrink-0"></i>
+                        <span>Designed agents for resume parsing, candidate ranking, and job-role matching</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check" class="text-green-500 mr-2 mt-0.5 flex-shrink-0"></i>
+                        <span>Ensured collaborative decision-making across agents for efficient hiring</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check" class="text-green-500 mr-2 mt-0.5 flex-shrink-0"></i>
+                        <span>Reduced HR workload by automating key hiring tasks with intelligent workflows</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="project-card bg-gray-50 p-6 rounded-xl border border-gray-200 hover:border-blue-200 transition" data-aos="fade-up" data-aos-delay="100">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-xl font-semibold">Work_Nest</h3>
+                    <a href="https://github.com/nagarajp2004/work_nest" target="_blank" class="text-blue-600 hover:text-blue-800">
+                        <i data-feather="github"></i>
+                    </a>
+                </div>
+                <p class="text-gray-600 mb-4">Django-based task management system designed to facilitate task assignments between managers and employees.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">Python</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">Django</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">HTML</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">CSS</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">Javascript</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">SQLite</span>
+                </div>
+                <ul class="space-y-2 text-sm text-gray-600">
+                    <li class="flex items-start">
+                        <i data-feather="check" class="text-green-500 mr-2 mt-0.5 flex-shrink-0"></i>
+                        <span>Promotes collaborative work culture by allowing employees to assign tasks to peers</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check" class="text-green-500 mr-2 mt-0.5 flex-shrink-0"></i>
+                        <span>Ensures clear accountability by tracking task creator and assignee with timestamps</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Project 3 -->
+            <div class="project-card bg-gray-50 p-6 rounded-xl border border-gray-200 hover:border-blue-200 transition" data-aos="fade-up" data-aos-delay="200">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-xl font-semibold">CodeDrop</h3>
+                    <a href="https://github.com/nagarajp2004/CodeDrop" target="_blank" class="text-blue-600 hover:text-blue-800">
+                        <i data-feather="github"></i>
+                    </a>
+                </div>
+                <p class="text-gray-600 mb-4">Creative web platform designed to help users stay focused and motivated on their goals through affirmations.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">React.js</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">Django</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">MySQL</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">Javascript</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">Python</span>
+                    <span class="skill-pill bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs font-medium">Twilio</span>
+                </div>
+                <ul class="space-y-2 text-sm text-gray-600">
+                    <li class="flex items-start">
+                        <i data-feather="check" class="text-green-500 mr-2 mt-0.5 flex-shrink-0"></i>
+                        <span>Allows users to drop short affirmations or "code-like" motivational messages</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check" class="text-green-500 mr-2 mt-0.5 flex-shrink-0"></i>
+                        <span>Acts as daily mental triggers to reinforce productivity and positive thinking</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check" class="text-green-500 mr-2 mt-0.5 flex-shrink-0"></i>
+                        <span>Blends the aesthetic of code with personal growth</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Certifications Section -->
+    <section id="skills" class="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold mb-4">Skills & Certifications</h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto"></div>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Skills -->
+            <div data-aos="fade-right">
+                <h3 class="text-xl font-semibold mb-6">Technical Skills</h3>
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="font-medium mb-2">Programming Languages</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill bg-blue-100 text-blue-800 px-4 py-2 rounded-full">C++</span>
+                            <span class="skill-pill bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Python</span>
+                            <span class="skill-pill bg-blue-100 text-blue-800 px-4 py-2 rounded-full">JavaScript</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-medium mb-2">Web Development</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill bg-purple-100 text-purple-800 px-4 py-2 rounded-full">HTML</span>
+                            <span class="skill-pill bg-purple-100 text-purple-800 px-4 py-2 rounded-full">CSS</span>
+                            <span class="skill-pill bg-purple-100 text-purple-800 px-4 py-2 rounded-full">React.js</span>
+                            <span class="skill-pill bg-purple-100 text-purple-800 px-4 py-2 rounded-full">Django</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-medium mb-2">Data Science & ML</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill bg-green-100 text-green-800 px-4 py-2 rounded-full">Pandas</span>
+                            <span class="skill-pill bg-green-100 text-green-800 px-4 py-2 rounded-full">NumPy</span>
+                            <span class="skill-pill bg-green-100 text-green-800 px-4 py-2 rounded-full">Machine Learning</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-medium mb-2">Databases</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full">SQL</span>
+                            <span class="skill-pill bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full">MySQL</span>
+                            <span class="skill-pill bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full">SQLite</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-medium mb-2">Cloud & Others</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-pill bg-red-100 text-red-800 px-4 py-2 rounded-full">Microsoft Azure</span>
+                            <span class="skill-pill bg-red-100 text-red-800 px-4 py-2 rounded-full">DBMS</span>
+                            <span class="skill-pill bg-red-100 text-red-800 px-4 py-2 rounded-full">OOPs</span>
+                            <span class="skill-pill bg-red-100 text-red-800 px-4 py-2 rounded-full">DSA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Certifications -->
+            <div data-aos="fade-left">
+                <h3 class="text-xl font-semibold mb-6">Certifications</h3>
+                <div class="space-y-6">
+                    <!-- Certification 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                <i data-feather="award" class="text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Azure Fundamentals (AZ-900)</h4>
+                                <p class="text-gray-600 text-sm mt-1">Microsoft Azure</p>
+                                <p class="text-gray-600 text-sm mt-2">
+                                    Gained knowledge about core Azure services like virtual machines, storage, and networking. 
+                                    Understood Azure pricing, resource management, and security controls.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mt-3">
+                                    <span class="bg-gray-100 px-3 py-1 rounded-full text-xs">Cloud Computing</span>
+                                    <span class="bg-gray-100 px-3 py-1 rounded-full text-xs">Microsoft Azure</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Certification 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-3 rounded-lg mr-4">
+                                <i data-feather="award" class="text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Database Management System</h4>
+                                <p class="text-gray-600 text-sm mt-1">Infosys Springboard</p>
+                                <p class="text-gray-600 text-sm mt-2">
+                                    Completed the Database Management System – Part 1 certification, gaining foundational skills in SQL, 
+                                    relational design, and database operations.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mt-3">
+                                    <span class="bg-gray-100 px-3 py-1 rounded-full text-xs">DBMS</span>
+                                    <span class="bg-gray-100 px-3 py-1 rounded-full text-xs">SQL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto bg-white rounded-xl shadow-sm">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold mb-4">Get In Touch</h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto"></div>
+        </div>
+        <div class="flex flex-col md:flex-row gap-8">
+            <div class="md:w-1/2" data-aos="fade-right">
+                <h3 class="text-xl font-semibold mb-6">Contact Information</h3>
+                <div class="space-y-4">
+                    <div class="flex items-start">
+                        <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                            <i data-feather="mail" class="text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Email</h4>
+                            <p class="text-gray-600">1rn22cs095.nagarajp@rnsit.ac.in</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-purple-100 p-3 rounded-lg mr-4">
+                            <i data-feather="phone" class="text-purple-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Phone</h4>
+                            <p class="text-gray-600">+91-7090925960</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-green-100 p-3 rounded-lg mr-4">
+                            <i data-feather="map-pin" class="text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Location</h4>
+                            <p class="text-gray-600">Bengaluru, Karnataka, India - 560098</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-8">
+                    <h3 class="text-xl font-semibold mb-4">Connect With Me</h3>
+                    <div class="flex space-x-4">
+                        <a href="https://www.linkedin.com/in/nagaraj-p-2b9496256/" target="_blank" class="bg-blue-100 hover:bg-blue-200 p-3 rounded-full transition">
+                            <i data-feather="linkedin" class="text-blue-600"></i>
+                        </a>
+                        <a href="https://github.com/nagarajp2004" target="_blank" class="bg-gray-100 hover:bg-gray-200 p-3 rounded-full transition">
+                            <i data-feather="github" class="text-gray-600"></i>
+                        </a>
+                        <a href="https://wa.me/917090925960" target="_blank" class="bg-green-100 hover:bg-green-200 p-3 rounded-full transition">
+                            <i data-feather="message-circle" class="text-green-600"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <h3 class="text-xl font-semibold mb-6">Send Me a Message</h3>
+                <form class="space-y-4">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                        <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition">
+                    </div>
+                    <div>
+                        <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+                        <input type="text" id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition"></textarea>
+                    </div>
+                    <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition w-full">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0">
+                <span class="text-xl font-bold gradient-text">Nagaraj P</span>
+                <p class="text-gray-600 text-sm mt-1">Computer Science Engineer</p>
+            </div>
+            <div class="flex space-x-6">
+                <a href="#about" class="text-gray-600 hover:text-blue-600 transition">About</a>
+                <a href="#education" class="text-gray-600 hover:text-blue-600 transition">Education</a>
+                <a href="#projects" class="text-gray-600 hover:text-blue-600 transition">Projects</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-600 transition">Contact</a>
+            </div>
+        </div>
+        <div class="border-t border-gray-200 mt-8 pt-8 text-center text-gray-500 text-sm">
+            <p>© 2023 Nagaraj P. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuBtn.querySelector('svg');
+            if (mobileMenu.classList.contains('hidden')) {
+                feather.replace();
+            } else {
+                icon.setAttribute('data-feather', 'x');
+                feather.replace();
+            }
+        });
+
+        // Close mobile menu when clicking on a link
+        const mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                const icon = menuBtn.querySelector('svg');
+                icon.setAttribute('data-feather', 'menu');
+                feather.replace();
+            });
+        });
+
+        feather.replace();
+    </script>
+</body>
+</html>
